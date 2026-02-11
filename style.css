@@ -1,0 +1,32 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+body { 
+    height: 100vh; 
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); 
+    display: flex; justify-content: center; align-items: center; 
+}
+.todo-container { 
+    background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(15px); 
+    padding: 30px; border-radius: 20px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5); 
+    width: 90%; max-width: 400px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+h1 { color: white; text-align: center; margin-bottom: 20px; }
+.input-group { display: flex; gap: 10px; margin-bottom: 20px; }
+input { 
+    flex: 1; padding: 12px; border: none; border-radius: 8px; 
+    background: rgba(255,255,255,0.2); color: white; outline: none; 
+}
+input::placeholder { color: #ccc; }
+button { 
+    background: #00d2ff; border: none; padding: 10px 20px; 
+    border-radius: 8px; color: white; font-weight: bold; cursor: pointer; 
+}
+li { 
+    background: rgba(255,255,255,0.1); color: white; padding: 12px; 
+    border-radius: 8px; margin-bottom: 10px; list-style: none;
+    display: flex; justify-content: space-between; align-items: center;
+}
+.delete-btn { cursor: pointer; color: #ff4b2b; font-weight: bold; }
+.completed { text-decoration: line-through; opacity: 0.5; }
